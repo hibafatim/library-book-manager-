@@ -3,9 +3,9 @@
 Student: Hiba Fatima  Roll no: 012  Option: B (Library Book Manager)
 
 ## Live links (fill in before submitting)
-- App (Vercel): https://
-- API (Render): https://
-- GitHub: https://github.com/
+- App (Vercel): https://library-book-manager-lk21.vercel.app
+- API (Vercel): https://library-book-manager-xi.vercel.app/api/books
+- GitHub: https://github.com/hibafatim/library-book-manager-
 
 ## FIRST 10 MINUTES (do these in order)
 1. Open this folder in VS Code.
