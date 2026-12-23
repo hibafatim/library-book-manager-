@@ -32,3 +32,4 @@ See steps 3 and 4 above.
 | POST | /api/books | create |
 | PATCH | /api/books/:id | update some fields |
 | DELETE | /api/books/:id | delete |
+# library-manager-
